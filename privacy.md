@@ -32,7 +32,7 @@ title: VAANI Privacy Policy
 - **No ads, no analytics, no tracking, no advertising ID.**
 - **Crash report.** If the app closes by itself, the error text is saved in a small file on your phone. It is shown to you
   the next time the app opens, with a Copy button. It leaves the phone only if you copy it and send it yourself.
-- **Settings** (theme, language, formats, and whether Pro was bought or the free trial was started) are kept on your phone.
+- **Settings** (theme, language, formats, and whether Pro was bought and which pro tools were tried on which recordings) are kept on your phone.
 
 ## Sharing and saving outside the app
 
